@@ -4,7 +4,7 @@
 * Install elastic beanstalk CLI 
  * [Windows](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install-windows.html)
  * [OS X](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install-osx.html)
-* Clone this directory `git clone git@github.com:timdownsisarealboy/ASPNetCoreWebAPI.git`
+* Clone this directory `git clone https://github.com/timdownsisarealboy/ASPNetCoreWebAPI.git`
 * Enter the cloned directory
 * Run `eb init`
  * Use provided credentials
